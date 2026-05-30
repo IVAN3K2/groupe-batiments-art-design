@@ -1,0 +1,50 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "portfolio": "Projects",
+    "contact": "Contact"
+  },
+  "cta": {
+    "whatsapp": "Chat on WhatsApp",
+    "quote": "Request a quote",
+    "discover": "Explore our projects",
+    "contact": "Contact us",
+    "learnMore": "Learn more",
+    "viewAll": "View all",
+    "send": "Send message"
+  },
+  "footer": {
+    "tagline": "Excellence in construction, architecture and premium finishes.",
+    "navigation": "Navigation",
+    "services": "Our services",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "follow": "Follow us"
+  },
+  "stats": {
+    "projects": "Completed projects",
+    "years": "Years of experience",
+    "clients": "Satisfied clients",
+    "experts": "Qualified experts"
+  },
+  "seo": {
+    "defaultTitle": "Groupe Bâtiments Art Design | Construction & Architecture",
+    "defaultDescription": "Premium construction, architecture, finishes and decoration company in Cameroon. Expertise, quality and prestige."
+  },
+  "form": {
+    "name": "Full name",
+    "email": "Email address",
+    "phone": "Phone",
+    "subject": "Subject",
+    "message": "Your message",
+    "success": "Thank you! Your message is ready. We will respond shortly.",
+    "quote": "Quote request",
+    "general": "General inquiry"
+  },
+  "lang": {
+    "fr": "Français",
+    "en": "English"
+  }
+}

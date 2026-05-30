@@ -1,0 +1,27 @@
+{
+  "seo": {
+    "title": "Réalisations | Groupe Bâtiments Art Design",
+    "description": "Portfolio de nos projets de construction, architecture et rénovation au Cameroun."
+  },
+  "hero": {
+    "title": "Nos réalisations",
+    "subtitle": "Des projets qui témoignent de notre savoir-faire"
+  },
+  "filters": {
+    "all": "Tous",
+    "residential": "Résidentiel",
+    "commercial": "Commercial",
+    "renovation": "Rénovation",
+    "architecture": "Architecture"
+  },
+  "projects": {
+    "p1": { "title": "Villa contemporaine", "category": "residential", "location": "Douala" },
+    "p2": { "title": "Complexe résidentiel", "category": "residential", "location": "Douala" },
+    "p3": { "title": "Façade commerciale", "category": "commercial", "location": "Douala" },
+    "p4": { "title": "Rénovation intérieure", "category": "renovation", "location": "Yaoundé" },
+    "p5": { "title": "Bâtiment administratif", "category": "commercial", "location": "Douala" },
+    "p6": { "title": "Conception architecturale", "category": "architecture", "location": "Douala" },
+    "p7": { "title": "Finitions premium", "category": "renovation", "location": "Douala" },
+    "p8": { "title": "Extension résidentielle", "category": "residential", "location": "Douala" }
+  }
+}

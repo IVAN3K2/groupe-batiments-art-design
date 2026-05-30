@@ -1,0 +1,81 @@
+{
+  "seo": {
+    "title": "Accueil | Groupe Bâtiments Art Design",
+    "description": "Construction, architecture et finitions premium au Cameroun. Confiez-nous vos projets les plus ambitieux."
+  },
+  "hero": {
+    "subtitle": "Construction · Architecture · Excellence",
+    "title": "Bâtir l'exception,",
+    "titleAccent": "sculpter l'avenir",
+    "description": "Groupe Bâtiments Art Design conçoit et réalise des projets d'envergure alliant expertise technique, esthétique raffinée et engagement qualité."
+  },
+  "intro": {
+    "label": "Qui sommes-nous",
+    "title": "Une expertise reconnue dans tous les métiers du bâtiment",
+    "text": "Depuis des années, nous accompagnons particuliers et professionnels dans la concrétisation de leurs ambitions immobilières. De la conception architecturale aux finitions les plus délicates, chaque détail compte.",
+    "point1": "Équipe pluridisciplinaire qualifiée",
+    "point2": "Respect des délais et des budgets",
+    "point3": "Matériaux et finitions premium"
+  },
+  "services": {
+    "label": "Nos expertises",
+    "title": "Des services complets pour vos projets",
+    "subtitle": "Une offre intégrée couvrant l'ensemble de la chaîne de valeur du bâtiment."
+  },
+  "portfolio": {
+    "label": "Portfolio",
+    "title": "Nos réalisations parlent pour nous",
+    "subtitle": "Découvrez une sélection de projets qui illustrent notre savoir-faire."
+  },
+  "why": {
+    "label": "Pourquoi nous",
+    "title": "L'excellence comme standard",
+    "items": {
+      "quality": {
+        "title": "Qualité irréprochable",
+        "text": "Chaque chantier est supervisé avec rigueur pour garantir un résultat durable et esthétique."
+      },
+      "expertise": {
+        "title": "Expertise pluridisciplinaire",
+        "text": "Architecture, gros œuvre, finitions : une seule équipe pour un projet cohérent."
+      },
+      "trust": {
+        "title": "Confiance & transparence",
+        "text": "Communication claire, devis détaillés et suivi régulier tout au long du projet."
+      },
+      "innovation": {
+        "title": "Innovation & modernité",
+        "text": "Techniques contemporaines et solutions adaptées aux exigences actuelles."
+      }
+    }
+  },
+  "testimonials": {
+    "label": "Témoignages",
+    "title": "La confiance de nos clients",
+    "items": {
+      "t1": {
+        "text": "Un travail remarquable du début à la fin. L'équipe a su comprendre notre vision et la dépasser.",
+        "author": "Client résidentiel",
+        "role": "Projet villa contemporaine"
+      },
+      "t2": {
+        "text": "Professionnalisme, respect des délais et finitions impeccables. Je recommande sans hésitation.",
+        "author": "Entrepreneur",
+        "role": "Rénovation commerciale"
+      },
+      "t3": {
+        "text": "Une équipe à l'écoute, réactive et compétente. Notre siège social est magnifique.",
+        "author": "Directeur d'entreprise",
+        "role": "Construction bureaux"
+      }
+    }
+  },
+  "ctaMid": {
+    "title": "Prêt à concrétiser votre projet ?",
+    "text": "Échangez directement avec notre équipe sur WhatsApp pour une réponse rapide et personnalisée."
+  },
+  "ctaFinal": {
+    "title": "Donnons vie à votre ambition",
+    "text": "Contactez-nous dès aujourd'hui pour un devis gratuit et un accompagnement sur mesure."
+  }
+}

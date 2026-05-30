@@ -1,0 +1,37 @@
+{
+  "seo": {
+    "title": "Services | Groupe Bâtiments Art Design",
+    "description": "Architecture, construction, finitions, décoration, câblage et tôlage. Une offre complète pour vos projets."
+  },
+  "hero": {
+    "title": "Nos services",
+    "subtitle": "Une expertise intégrée pour chaque étape de votre projet"
+  },
+  "pageIntro": "Nous couvrons l'ensemble des métiers du bâtiment avec une approche premium, du concept initial à la livraison clés en main.",
+  "items": {
+    "architecture": {
+      "title": "Architecture",
+      "description": "Conception sur mesure, plans détaillés et accompagnement créatif pour des espaces uniques et fonctionnels."
+    },
+    "construction": {
+      "title": "Construction",
+      "description": "Gros œuvre, structure et exécution de chantiers résidentiels, commerciaux et industriels."
+    },
+    "finissions": {
+      "title": "Finissions",
+      "description": "Finitions intérieures et extérieures d'exception : carrelage, peinture, plafonds et revêtements."
+    },
+    "decoration": {
+      "title": "Décoration",
+      "description": "Aménagement intérieur, harmonie des matériaux et personnalisation de vos espaces de vie."
+    },
+    "cablage": {
+      "title": "Câblage",
+      "description": "Installations électriques conformes aux normes, réseaux et domotique pour un habitat moderne."
+    },
+    "tolage": {
+      "title": "Tôlage",
+      "description": "Couverture, bardage et solutions métalliques durables pour protéger et sublimer vos bâtiments."
+    }
+  }
+}

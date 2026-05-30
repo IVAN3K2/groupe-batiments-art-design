@@ -1,0 +1,26 @@
+.services-intro {
+  font-size: 1.15rem;
+  line-height: 1.85;
+  color: var(--color-text-muted);
+  max-width: 720px;
+  margin: 0 auto var(--space-xl);
+  text-align: center;
+}
+
+.services-page-grid {
+  display: grid;
+  gap: var(--space-md);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .services-page-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .services-page-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

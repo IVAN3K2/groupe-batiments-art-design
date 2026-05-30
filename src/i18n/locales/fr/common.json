@@ -1,0 +1,50 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "portfolio": "Réalisations",
+    "contact": "Contact"
+  },
+  "cta": {
+    "whatsapp": "Discuter sur WhatsApp",
+    "quote": "Demander un devis",
+    "discover": "Découvrir nos réalisations",
+    "contact": "Nous contacter",
+    "learnMore": "En savoir plus",
+    "viewAll": "Voir tout",
+    "send": "Envoyer le message"
+  },
+  "footer": {
+    "tagline": "Excellence en construction, architecture et finitions haut de gamme.",
+    "navigation": "Navigation",
+    "services": "Nos services",
+    "contact": "Contact",
+    "rights": "Tous droits réservés.",
+    "follow": "Suivez-nous"
+  },
+  "stats": {
+    "projects": "Projets réalisés",
+    "years": "Années d'expérience",
+    "clients": "Clients satisfaits",
+    "experts": "Experts qualifiés"
+  },
+  "seo": {
+    "defaultTitle": "Groupe Bâtiments Art Design | Construction & Architecture",
+    "defaultDescription": "Entreprise premium de construction, architecture, finitions et décoration au Cameroun. Expertise, qualité et prestige."
+  },
+  "form": {
+    "name": "Nom complet",
+    "email": "Adresse e-mail",
+    "phone": "Téléphone",
+    "subject": "Sujet",
+    "message": "Votre message",
+    "success": "Merci ! Votre message a été préparé. Nous vous répondrons rapidement.",
+    "quote": "Demande de devis",
+    "general": "Question générale"
+  },
+  "lang": {
+    "fr": "Français",
+    "en": "English"
+  }
+}

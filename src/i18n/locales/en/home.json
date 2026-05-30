@@ -1,0 +1,81 @@
+{
+  "seo": {
+    "title": "Home | Groupe Bâtiments Art Design",
+    "description": "Premium construction, architecture and finishes in Cameroon. Trust us with your most ambitious projects."
+  },
+  "hero": {
+    "subtitle": "Construction · Architecture · Excellence",
+    "title": "Building the exceptional,",
+    "titleAccent": "shaping the future",
+    "description": "Groupe Bâtiments Art Design designs and delivers large-scale projects combining technical expertise, refined aesthetics and quality commitment."
+  },
+  "intro": {
+    "label": "Who we are",
+    "title": "Recognized expertise across all building trades",
+    "text": "For years, we have supported individuals and businesses in realizing their property ambitions. From architectural design to the finest finishes, every detail matters.",
+    "point1": "Qualified multidisciplinary team",
+    "point2": "On-time and on-budget delivery",
+    "point3": "Premium materials and finishes"
+  },
+  "services": {
+    "label": "Our expertise",
+    "title": "Complete services for your projects",
+    "subtitle": "An integrated offering covering the entire building value chain."
+  },
+  "portfolio": {
+    "label": "Portfolio",
+    "title": "Our work speaks for itself",
+    "subtitle": "Discover a selection of projects showcasing our know-how."
+  },
+  "why": {
+    "label": "Why us",
+    "title": "Excellence as our standard",
+    "items": {
+      "quality": {
+        "title": "Impeccable quality",
+        "text": "Every site is rigorously supervised to ensure a durable and aesthetic result."
+      },
+      "expertise": {
+        "title": "Multidisciplinary expertise",
+        "text": "Architecture, structural work, finishes: one team for a coherent project."
+      },
+      "trust": {
+        "title": "Trust & transparency",
+        "text": "Clear communication, detailed quotes and regular follow-up throughout."
+      },
+      "innovation": {
+        "title": "Innovation & modernity",
+        "text": "Contemporary techniques and solutions adapted to today's requirements."
+      }
+    }
+  },
+  "testimonials": {
+    "label": "Testimonials",
+    "title": "Our clients' trust",
+    "items": {
+      "t1": {
+        "text": "Outstanding work from start to finish. The team understood and exceeded our vision.",
+        "author": "Residential client",
+        "role": "Contemporary villa project"
+      },
+      "t2": {
+        "text": "Professionalism, on-time delivery and impeccable finishes. Highly recommended.",
+        "author": "Business owner",
+        "role": "Commercial renovation"
+      },
+      "t3": {
+        "text": "A responsive, skilled and attentive team. Our headquarters looks magnificent.",
+        "author": "Company director",
+        "role": "Office construction"
+      }
+    }
+  },
+  "ctaMid": {
+    "title": "Ready to bring your project to life?",
+    "text": "Chat directly with our team on WhatsApp for a fast, personalized response."
+  },
+  "ctaFinal": {
+    "title": "Let's bring your ambition to life",
+    "text": "Contact us today for a free quote and tailored support."
+  }
+}

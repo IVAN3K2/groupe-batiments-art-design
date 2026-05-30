@@ -1,0 +1,45 @@
+{
+  "seo": {
+    "title": "À propos | Groupe Bâtiments Art Design",
+    "description": "Découvrez notre histoire, vision, mission et valeurs. Une équipe passionnée au service de l'excellence."
+  },
+  "hero": {
+    "title": "À propos de nous",
+    "subtitle": "Passion, expertise et engagement au cœur de chaque projet"
+  },
+  "history": {
+    "label": "Notre histoire",
+    "title": "Une aventure bâtie sur la confiance",
+    "text": "Groupe Bâtiments Art Design est né de la volonté d'offrir au Cameroun une alternative premium dans le secteur du bâtiment. Forts d'une expérience terrain solide, nous avons développé une approche intégrée qui place la qualité et la satisfaction client au premier plan."
+  },
+  "vision": {
+    "label": "Vision",
+    "title": "Devenir la référence de l'excellence constructive",
+    "text": "Nous aspirons à être reconnus comme le partenaire de choix pour les projets ambitieux, en combinant savoir-faire artisanal et standards internationaux."
+  },
+  "mission": {
+    "label": "Mission",
+    "title": "Concrétiser vos ambitions avec rigueur",
+    "text": "Accompagner chaque client de la conception à la livraison, en garantissant transparence, respect des engagements et résultats à la hauteur de leurs attentes."
+  },
+  "values": {
+    "label": "Valeurs",
+    "title": "Ce qui nous guide",
+    "items": {
+      "excellence": { "title": "Excellence", "text": "Viser le meilleur dans chaque détail." },
+      "integrity": { "title": "Intégrité", "text": "Honnêteté et transparence en toutes circonstances." },
+      "innovation": { "title": "Innovation", "text": "Adopter les meilleures pratiques du secteur." },
+      "commitment": { "title": "Engagement", "text": "Dévouement total à la réussite de vos projets." }
+    }
+  },
+  "team": {
+    "label": "Notre équipe",
+    "title": "Des professionnels passionnés",
+    "subtitle": "Une équipe pluridisciplinaire unie par la même exigence de qualité.",
+    "members": {
+      "m1": { "name": "Direction générale", "role": "Pilotage & stratégie" },
+      "m2": { "name": "Bureau d'études", "role": "Architecture & conception" },
+      "m3": { "name": "Équipe chantier", "role": "Exécution & supervision" }
+    }
+  }
+}

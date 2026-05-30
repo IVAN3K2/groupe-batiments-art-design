@@ -1,0 +1,37 @@
+{
+  "seo": {
+    "title": "Services | Groupe Bâtiments Art Design",
+    "description": "Architecture, construction, finishes, decoration, wiring and sheet metal. A complete offering for your projects."
+  },
+  "hero": {
+    "title": "Our services",
+    "subtitle": "Integrated expertise for every stage of your project"
+  },
+  "pageIntro": "We cover all building trades with a premium approach, from initial concept to turnkey delivery.",
+  "items": {
+    "architecture": {
+      "title": "Architecture",
+      "description": "Custom design, detailed plans and creative support for unique, functional spaces."
+    },
+    "construction": {
+      "title": "Construction",
+      "description": "Structural work and execution of residential, commercial and industrial projects."
+    },
+    "finissions": {
+      "title": "Finishes",
+      "description": "Exceptional interior and exterior finishes: tiling, painting, ceilings and cladding."
+    },
+    "decoration": {
+      "title": "Decoration",
+      "description": "Interior design, material harmony and personalization of your living spaces."
+    },
+    "cablage": {
+      "title": "Electrical wiring",
+      "description": "Standards-compliant electrical installations, networks and home automation."
+    },
+    "tolage": {
+      "title": "Sheet metal work",
+      "description": "Roofing, cladding and durable metal solutions to protect and enhance buildings."
+    }
+  }
+}

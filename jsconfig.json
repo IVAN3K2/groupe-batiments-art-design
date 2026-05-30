@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",          // Version JavaScript cible
+    "module": "ESNext",          // Type de module
+    "jsx": "react-jsx",          // Pour React 17+ JSX transform
+    "baseUrl": "src",            // Point de départ des imports relatifs
+    "paths": {
+      "*": ["*"]                 // Résout tous les chemins relatifs à src
+    },
+    "allowSyntheticDefaultImports": true,  // Pour imports par défaut
+    "strict": false                        // Désactive vérification stricte (optionnel)
+  },
+  "include": ["src/**/*"]       // Inclut tout le dossier src
+}

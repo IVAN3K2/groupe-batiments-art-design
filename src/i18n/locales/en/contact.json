@@ -1,0 +1,19 @@
+{
+  "seo": {
+    "title": "Contact | Groupe Bâtiments Art Design",
+    "description": "Contact us for a free quote. WhatsApp, phone, email and contact form."
+  },
+  "hero": {
+    "title": "Contact us",
+    "subtitle": "Our team is ready to discuss your project"
+  },
+  "info": {
+    "phone": "Phone / WhatsApp",
+    "email": "Email",
+    "address": "Address",
+    "hours": "Hours",
+    "hoursValue": "Mon – Sat: 8am – 6pm"
+  },
+  "formTitle": "Send us a message",
+  "formSubtitle": "Fill out the form or contact us directly on WhatsApp for a quick response."
+}

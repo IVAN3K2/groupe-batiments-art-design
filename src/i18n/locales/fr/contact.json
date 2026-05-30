@@ -1,0 +1,19 @@
+{
+  "seo": {
+    "title": "Contact | Groupe Bâtiments Art Design",
+    "description": "Contactez-nous pour un devis gratuit. WhatsApp, téléphone, e-mail et formulaire."
+  },
+  "hero": {
+    "title": "Contactez-nous",
+    "subtitle": "Notre équipe est à votre écoute pour étudier votre projet"
+  },
+  "info": {
+    "phone": "Téléphone / WhatsApp",
+    "email": "E-mail",
+    "address": "Adresse",
+    "hours": "Horaires",
+    "hoursValue": "Lun – Sam : 8h – 18h"
+  },
+  "formTitle": "Envoyez-nous un message",
+  "formSubtitle": "Remplissez le formulaire ou contactez-nous directement sur WhatsApp pour une réponse rapide."
+}

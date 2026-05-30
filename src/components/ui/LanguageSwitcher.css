@@ -1,0 +1,40 @@
+.lang-switcher {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+.lang-switcher__btn {
+  padding: 0.25rem 0.4rem;
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+}
+
+.lang-switcher__btn--active {
+  color: var(--color-gold);
+}
+
+.lang-switcher__btn:hover {
+  color: var(--color-navy);
+}
+
+.lang-switcher--light .lang-switcher__btn {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.lang-switcher--light .lang-switcher__btn--active,
+.lang-switcher--light .lang-switcher__btn:hover {
+  color: var(--color-gold-light);
+}
+
+.lang-switcher__sep {
+  color: var(--color-border);
+  font-size: 0.7rem;
+}
+
+.lang-switcher--light .lang-switcher__sep {
+  color: rgba(255, 255, 255, 0.3);
+}

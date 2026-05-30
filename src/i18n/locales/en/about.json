@@ -1,0 +1,45 @@
+{
+  "seo": {
+    "title": "About | Groupe Bâtiments Art Design",
+    "description": "Discover our history, vision, mission and values. A passionate team dedicated to excellence."
+  },
+  "hero": {
+    "title": "About us",
+    "subtitle": "Passion, expertise and commitment at the heart of every project"
+  },
+  "history": {
+    "label": "Our history",
+    "title": "A journey built on trust",
+    "text": "Groupe Bâtiments Art Design was born from the desire to offer a premium alternative in Cameroon's building sector. With solid field experience, we developed an integrated approach placing quality and client satisfaction first."
+  },
+  "vision": {
+    "label": "Vision",
+    "title": "Becoming the benchmark for construction excellence",
+    "text": "We aim to be recognized as the partner of choice for ambitious projects, combining craftsmanship and international standards."
+  },
+  "mission": {
+    "label": "Mission",
+    "title": "Delivering your ambitions with rigor",
+    "text": "Supporting each client from design to delivery, ensuring transparency, commitment and results that exceed expectations."
+  },
+  "values": {
+    "label": "Values",
+    "title": "What guides us",
+    "items": {
+      "excellence": { "title": "Excellence", "text": "Aiming for the best in every detail." },
+      "integrity": { "title": "Integrity", "text": "Honesty and transparency at all times." },
+      "innovation": { "title": "Innovation", "text": "Adopting the industry's best practices." },
+      "commitment": { "title": "Commitment", "text": "Total dedication to your project's success." }
+    }
+  },
+  "team": {
+    "label": "Our team",
+    "title": "Passionate professionals",
+    "subtitle": "A multidisciplinary team united by the same quality standards.",
+    "members": {
+      "m1": { "name": "General management", "role": "Leadership & strategy" },
+      "m2": { "name": "Design office", "role": "Architecture & design" },
+      "m3": { "name": "Site team", "role": "Execution & supervision" }
+    }
+  }
+}
